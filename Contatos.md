@@ -5,7 +5,7 @@ Site Oficial:[http://camilayahn.com.br/guia-das-unhas-decoradas/](http://camilay
 	About.me:[https://about.me/sarahcarvalhof](https://about.me/sarahcarvalhof) <br/>
 	Google Plus:[https://plus.google.com/u/0/collection/QkClEE](https://plus.google.com/u/0/collection/QkClEE) <br/>
 	Youtube: [https://www.youtube.com/watch?v=wSWTcu9imwk](https://www.youtube.com/watch?v=wSWTcu9imwk)<br/>
-	Github: [LINK](LINK)<br/>
+	Github: [https://github.com/Sarahcarvalho/Unhas-decoradas/wiki/Contatos](https://github.com/Sarahcarvalho/Unhas-decoradas/wiki/Contatos)<br/>
 	Tumblr: [LINK](LINK)<br/>
 	Flickr: [LINK](LINK)<br/>
 	Pintrest:[LINK](LINK)<br/>
